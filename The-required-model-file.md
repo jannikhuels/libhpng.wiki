@@ -12,6 +12,6 @@ Discrete Places should also contain the attribute "marking" which implies the nu
 
 Continuous Places should have the attibutes "capacity" for the place's maximum fluid capacity and "level" for the fluid level of the place in the initial state, both values have the be convertible to Double values.
 
-Within the &lt;transitions&gt; section there can be 5 kinds of transitions: &lt;ImmediateTranstion&gt;, &lt;DeterministicTranstion&gt;, &lt;GeneralTranstion&gt;, &lt;ContinuousTranstion&gt; and &lt;DynamicContinuousTranstion&gt;.
+Within the &lt;transitions&gt; section there can be 5 kinds of transitions: &lt;ImmediateTransition&gt;, &lt;DeterministicTransition&gt;, &lt;GeneralTransition&gt;, &lt;ContinuousTransition&gt; and &lt;DynamicContinuousTransition&gt;.
 
 
