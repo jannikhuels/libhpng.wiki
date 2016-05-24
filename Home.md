@@ -1,0 +1,5 @@
+### Welcome to the libhpng wiki!
+
+This wiki is about the project "libhpng" by the group of safety-critical systems which is part of the institute of Computer Science at the Westfälischen Wilhelms-Universität Münster and lead by Prof. Dr. Anne Remke.
+
+This wiki is to give an overview about the libhpng library created for the investigation, simulation and model-checking of hybrid Petri nets with general transitions.
