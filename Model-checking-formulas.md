@@ -3,7 +3,7 @@ The model checking functions of the libhpng require an input of a SMC formula de
 * The input has to begin with a point in time for which the formula should be checked. This time specification has to be of the form "x.x:" (for example "3.0:" ). The decimal point has to be included and a colon has to follow.
 * After the time specification there has to be one of the following expressions:
 	1. "P=?" for the calculation of the mean value of all simulations and the corresponding confidence interval. The interval can have a specified width determining the number of runs or the number of runs can be set instead. Furthermore the confidence level has to be specified. 
-	2. "P~x.x" where "~" has to be replaced by "<", "<=", "=", ">" or ">=" (for example "P<0.5" or "P>=0.1"). This expression is used for hypothesis testing.
+	2. "P~x.x" where "~" has to be replaced by "<", "<=", "=", ">" or ">=" (for example "P\<0.5" or "P\>=0.1\"). This expression is used for hypothesis testing.
 * The expression is followed by a SMC formula surrounded by brackets "(" and ")". Brackets can be nested arbitrarily. Allowed types of formulas are as follows, where Φ1 and Φ2 are SMC formulas again.
 
 	1. Simple atomic property (see below)
