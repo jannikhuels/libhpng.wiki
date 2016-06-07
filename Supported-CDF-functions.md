@@ -1,6 +1,6 @@
 The following table gives an overview about the CDF functions that can be used for the firing behaviour of general transitions.
 
-The documentation of the used library classes can be found at:
+The documentation of the used library classes can be found at: 
 [http://www.iro.umontreal.ca/~simardr/ssj/doc/html/umontreal/iro/lecuyer/randvar/RandomVariateGen.html](http://www.iro.umontreal.ca/~simardr/ssj/doc/html/umontreal/iro/lecuyer/randvar/RandomVariateGen.html)
 
 
@@ -27,4 +27,4 @@ The documentation of the used library classes can be found at:
 | Pareto | _pareto_ | _alpha_, _beta_ ∈ ℝ⁺ | ParetoGen |
 | Rayleigh | _rayleigh_ | _a_ ∈ ℝ, _beta_ ∈ ℝ⁺ |RayleighGen |
 | Student | _student_ | _n_ ∈ ℕ⁺ | StudentGen |
-| Weibull | _weibull_ | _alpha_, _lambda_ ∈ ℝ⁺, delta ∈ ℝ | WeibullGen
+| Weibull | _weibull_ | _alpha_, _lambda_ ∈ ℝ⁺, delta ∈ ℝ | WeibullGen |
