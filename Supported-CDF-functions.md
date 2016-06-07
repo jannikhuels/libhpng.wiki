@@ -2,7 +2,7 @@ The following table gives an overview about the CDF functions that can be used f
 
 
 |CDF function|Required value in XML|Required parameters|Reference|
-| ---------- |:-------------------:| -----------------:|--------:|
+| ---------- |:-------------------:|: -----------------:|--------|
 | Uniform | _uniform_ | 'a', 'b'
 | Normal | _normal_ | 
 | Folded normal | _folded normal_ | 
