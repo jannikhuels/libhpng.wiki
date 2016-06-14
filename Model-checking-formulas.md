@@ -6,7 +6,7 @@ The model checking functions of the libhpng require an input of a SMC formula de
 	2. "**P~x.x**" where "~" has to be replaced by "<" or ">=" (for example "P&gt;=0.5" or "P&lt;=0.1"). This expression is used for the sequiential probabilty ratio test.
 * The expression is followed by a SMC formula surrounded by brackets "(" and ")". Brackets can be nested arbitrarily. Allowed types of formulas are as follows, where Φ1 and Φ2 are SMC formulas again.
 
-	1. True (always valid) "tt"
+	1. True "**tt**"
         2. Simple atomic property (see below)
 	3. Negation "**!Φ1**"
 	4. Conjunction "**AND(Φ1, Φ2)**"
