@@ -8,3 +8,5 @@ The following commands can are provided by the shell application in the _Main.ja
 
 3. Parse a model checking formula (without checking) and get the formula tree: **parse formula**
  - no option is required. The formula has to be entered after returning the shell option.
+
+You can find a description for the [required model file](https://github.com/jannikhuels/libhpng/wiki/The-required-model-file) and the syntax of the [model checking formulas](https://github.com/jannikhuels/libhpng/wiki/Model-checking-formulas) in this wiki.
