@@ -2,7 +2,9 @@ The following commands can are provided by the shell application in the _Main.ja
 
 1. Read in an xml model file: **read model**
  - mandatory option _--path_: String containing the file path of the xml model file.
+
 2. Change the path of the application log file (note: this is not the shell log): **change logfile**
  - mandatory option _--path_: String containing the new file path for the log file.
+
 3. Parse a model checking formula (without checking) and get the formula tree: **parse formula**
  - no option is required. The formula has to be entered after returning the shell option.
