@@ -24,5 +24,5 @@ The model checking functions of the libhpng require an input of a SMC formula de
 <li>The number of tokens in a discrete place compared to an integer value: "**tokens('id')~x**"</li>
 <li>Enabled status of any kind of transition: "**enabled('id')**"</li>
 <li>The clock value of a deterministic transition compared to a decimal value: "**clock('id')~x.x**"</li>
-<li>The number of firings of a general transition compared to an integer value: "**firings('id')~x**"</li>
+<li>The enabling time of a general transition compared to an decimal value: "**enablingtime('id')~x.x**"</li>
 <li>Check if the condition of a guard arc is fulfilled "**condition('id')**"</li><p></li>
