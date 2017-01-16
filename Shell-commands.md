@@ -13,4 +13,4 @@ The following commands can are provided by the shell application in the _Main.ja
 
 
 
-You can find a description for the [required model file](https://github.com/jannikhuels/libhpng/wiki/The-required-model-file) and the syntax of the [model checking formulas](https://github.com/jannikhuels/libhpng/wiki/Model-checking-formulas) in this wiki.
+You can find a description for the [required model file](https://github.com/jannikhuels/libhpng/wiki/The-required-model-file) and the syntax of the [Model Checking properties](https://github.com/jannikhuels/libhpng/wiki/Model-checking-properties) in this section.
