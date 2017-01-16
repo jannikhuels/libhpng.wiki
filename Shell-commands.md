@@ -21,7 +21,7 @@ Within the tool, an overview of all commands can be requested with the command *
 
 6. Change a simulation parameter: **change _parametername_**
  - _parametername_ can be:
-* halfintervalwidth *
+* * * * halfintervalwidth *
 * halfwidthindifferenceregion *
 
 
