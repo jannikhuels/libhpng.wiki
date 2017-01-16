@@ -1,4 +1,4 @@
-The following table gives an overview about the CDF functions that can be used for the firing behaviour of general transitions.
+The following table gives an overview about the distributions which can be used within the tool for the firing behaviour of general transitions.
 
 The documentation of the used library classes can be found at: 
 [http://www.iro.umontreal.ca/~simardr/ssj/doc/html/umontreal/iro/lecuyer/randvar/RandomVariateGen.html](http://www.iro.umontreal.ca/~simardr/ssj/doc/html/umontreal/iro/lecuyer/randvar/RandomVariateGen.html)
