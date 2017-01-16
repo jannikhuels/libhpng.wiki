@@ -32,7 +32,7 @@ Within the tool, an overview of all commands can be requested with the command *
  - Mandatory option: **--n** _newvalue_: Number or decimal with the new parameter value.
 
 7. Set simulation to fixed number of runs: **set fixedruns**
-- No option is required.
+ - No option is required.
 
 8. Set simulation to optimal number of runs (defined by given parameters): **set optimalruns**
 - No option is required.
