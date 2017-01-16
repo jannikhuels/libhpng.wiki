@@ -3,5 +3,5 @@
   1. [Shell commands](https://github.com/jannikhuels/libhpng/wiki/Shell-commands)
   2. [The required model file](https://github.com/jannikhuels/libhpng/wiki/The-required-model-file)
   3. [Model checking formulas](https://github.com/jannikhuels/libhpng/wiki/Model-checking-formulas)
-3. [Supported CDF functions](https://github.com/jannikhuels/libhpng/wiki/Supported-CDF-functions)
+3. [Supported distributions](https://github.com/jannikhuels/libhpng/wiki/Supported-CDF-functions)
 
