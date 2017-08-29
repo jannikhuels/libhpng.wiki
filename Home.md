@@ -4,6 +4,6 @@ This wiki is about the project "HYPEG" by the group of safety-critical systems w
 
 This wiki is to give an overview about the _HYPEG_ tool created for the investigation, simulation and model-checking of hybrid Petri nets with general transitions.
 
-You can find a detailed thesis on the development of the tool [here](http://www.uni-muenster.de/imperia/md/content/informatik/agremke/masterthesis.pdf). In particular, we point to the second chapter presenting the theoretical background of the tool.
+You can find a detailed thesis on the development of the tool [here](https://www.uni-muenster.de/imperia/md/content/informatik/agremke/masterarbeit_carina_pilch.pdf). In particular, we point to the second chapter presenting the theoretical background of the tool.
 
 [Start here to learn more](https://github.com/jannikhuels/libhpng/wiki/Getting-started)
