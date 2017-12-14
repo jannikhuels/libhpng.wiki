@@ -2,7 +2,7 @@ _HYPEG_ is a Java library provided for the analysis and simulation of hybrid Pet
 
 You can either clone this repository and import the Java Maven project (including a shell for user input) or you can use the provided jar-file **__hypeg_1.0.jar__** and include it in your Java project. If you include the library, you can create an object of the class **HPnGSimulator** to work with.
 
-There is a _Main.java_ included (in the package _main_) for the basic use of _HYPEG_. Its _main_ function is a console application using _Java Spring Shell_ ([http://projects.spring.io/spring-shell/](http://projects.spring.io/spring-shell/)) for the user's input. We recommend to use _Maven_ ([https://maven.apache.org/](https://maven.apache.org/)) for a proper inclusion of all needed referenced libraries.
+If you clone the repository, there is a _Main.java_ included (in the package _main_) for the basic use of _HYPEG_. Its _main_ function is a console application using _Java Spring Shell_ ([http://projects.spring.io/spring-shell/](http://projects.spring.io/spring-shell/)) for the user's input. We recommend to use _Maven_ ([https://maven.apache.org/](https://maven.apache.org/)) for a proper inclusion of all needed referenced libraries.
 
 The tool contains different main functionalities using discrete-event simulation for HPnGs:
 * Plotting the fluid levels of continuous places for a fixed period of time
