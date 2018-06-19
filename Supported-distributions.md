@@ -19,7 +19,7 @@ The documentation of the used library classes can be found at:
 | Exponential | _exp_ | _lambda_ ∈ ℝ⁺ | ExponentialGen |
 | Fisher's F | _fisherf_ | _n_, _m_ ∈ ℕ⁺ | FisherFGen |
 | Frechet | _frechet_ | _alpha_, _beta_ ∈ ℝ⁺, delta ∈ ℝ | FrechetGen |
-| Gamma | _gamma_ | _alpha_, _lambda_ ∈ ℝ⁺ | GammaGen |
+| Gamma | _gamma_ | _alpha_, _beta_ ∈ ℝ⁺ (version 1.0: _lambda_ instead of _beta_) | GammaGen |
 | Inverse gamma | _inversegamma_ | _alpha_, _beta_ ∈ ℝ⁺ | InverseGammaGen |
 | Gumbel | _gumbel_ | _beta_ ∈ ℝ\\{0}, delta ∈ ℝ | GumbelGen |
 | Laplace | _laplace_ | _beta_ ∈ ℝ⁺, mu ∈ ℝ | LaplaceGen |
