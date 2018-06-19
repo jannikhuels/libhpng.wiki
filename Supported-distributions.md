@@ -23,7 +23,7 @@ The documentation of the used library classes can be found at:
 | Inverse gamma | _inversegamma_ | _alpha_, _beta_ ∈ ℝ⁺ | InverseGammaGen |
 | Gumbel (only in version 1.0) | _gumbel_ | _beta_ ∈ ℝ\\{0}, delta ∈ ℝ | GumbelGen |
 | Laplace | _laplace_ | _beta_ ∈ ℝ⁺, mu ∈ ℝ | LaplaceGen |
-| Logistic | _logistic_ | _mu_ ∈ ℝ, _lambda_ ∈ ℝ⁺ (version 1.0: _alpha_ instead of _mu_) | LogisticGen |
+| Logistic | _logistic_ | _mu_ ∈ ℝ, _beta_ ∈ ℝ⁺ (version 1.0: _alpha_ instead of _mu_ and _lambda_ instead of _1/beta_) | LogisticGen |
 | Log logistic | _loglogistic_ | _alpha_, _beta_ ∈ ℝ⁺ | LoglogisticGen |
 | Pareto | _pareto_ | _alpha_, _beta_ ∈ ℝ⁺ | ParetoGen |
 | Rayleigh | _rayleigh_ | _a_ ∈ ℝ, _beta_ ∈ ℝ⁺ |RayleighGen |
