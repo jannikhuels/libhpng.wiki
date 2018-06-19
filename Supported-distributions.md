@@ -9,10 +9,10 @@ The documentation of the used library classes can be found at:
 | Uniform | _uniform_ | _a_, _b_ ∈ ℝ with _a_ < _b_ | UniformGen |
 | Normal | _normal_ | _mu_ ∈ ℝ, _sigma_ ∈ ℝ⁺ | NormalGen |
 | Folded normal  | _foldednormal_ | _mu_ ∈ ℝ≥0, _sigma_ ∈ ℝ⁺ | FoldedNormalGen |
-| Half normal | _halfnormal_ |  _sigma_ ∈ ℝ⁺ (version 1.0: _mu_ ∈ ℝ) | HalfNormalGen |
+| Half normal | _halfnormal_ |  _sigma_ ∈ ℝ⁺ (version 1.0: _mu_ ∈ ℝ, later versions: _mu_=0) | HalfNormalGen |
 | Log normal | _lognormal_ | _mu_ ∈ ℝ, _sigma_ ∈ ℝ⁺ | LognormalGen |
 | Inverse normal | _inversenormal_ | _mu_, _lambda_ ∈ ℝ⁺ | InverseGaussianGen |
-| Beta | _beta_ | _alpha_, _beta_ ∈ ℝ⁺ (version 1.0: _a_, _b_ ∈ ℝ with _a_ < _b_) | BetaGen |
+| Beta | _beta_ | _alpha_, _beta_ ∈ ℝ⁺ (version 1.0: _a_, _b_ ∈ ℝ with _a_ < _b_, later version: _a_=0, _b_=1) | BetaGen |
 | Cauchy | _cauchy_ | _alpha_ ∈ ℝ, _beta_ ∈ ℝ⁺| CauchyGen |
 | Chi (only in version 1.0) | _chi_ | _nu_ ∈ ℕ⁺ | ChiGen |
 | Chi square | _chisquare_ | _n_ ∈ ℕ⁺ | ChiSquareGen |
