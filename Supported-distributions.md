@@ -14,7 +14,7 @@ The documentation of the used library classes can be found at:
 | Inverse normal | _inversenormal_ | _mu_, _lambda_ ∈ ℝ⁺ | InverseGaussianGen |
 | Beta | _beta_ | _alpha_, _beta_ ∈ ℝ⁺ (old version: _a_, _b_ ∈ ℝ with _a_ < _b_) | BetaGen |
 | Cauchy | _cauchy_ | _alpha_ ∈ ℝ, _beta_ ∈ ℝ⁺| CauchyGen |
-| Chi | _chi_ | _nu_ ∈ ℕ⁺ | ChiGen |
+| Chi (old version) | _chi_ | _nu_ ∈ ℕ⁺ | ChiGen |
 | Chi square | _chisquare_ | _n_ ∈ ℕ⁺ | ChiSquareGen |
 | Exponential | _exp_ | _lambda_ ∈ ℝ⁺ | ExponentialGen |
 | Fisher's F | _fisherf_ | _n_, _m_ ∈ ℕ⁺ | FisherFGen |
