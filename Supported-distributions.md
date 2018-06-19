@@ -28,4 +28,4 @@ The documentation of the used library classes can be found at:
 | Pareto | _pareto_ | _alpha_, _beta_ ∈ ℝ⁺ | ParetoGen |
 | Rayleigh | _rayleigh_ | _beta_ ∈ ℝ⁺ (version 1.0: _a_ ∈ ℝ required, later versions: fixed _a_=0) |RayleighGen |
 | Student | _student_ | _n_ ∈ ℕ⁺ | StudentGen |
-| Weibull | _weibull_ | _alpha_, _lambda_ ∈ ℝ⁺ (version 1.0: _delta_ ∈ ℝ required, later versions: fixed _delta_=0)| WeibullGen |
+| Weibull | _weibull_ | _alpha_, _beta_ ∈ ℝ⁺ (version 1.0:_lambda_ instead of _1/beta_ and _delta_ ∈ ℝ required, later versions: fixed _delta_=0)| WeibullGen |
