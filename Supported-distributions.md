@@ -26,6 +26,6 @@ The documentation of the used library classes can be found at:
 | Logistic | _logistic_ | _mu_ ∈ ℝ, _s_ ∈ ℝ⁺ (version 1.0: _alpha_ instead of _mu_ and _lambda_ instead of _1/s_) | LogisticGen |
 | Log logistic (only in version 1.0) | _loglogistic_ | _alpha_, _beta_ ∈ ℝ⁺ | LoglogisticGen |
 | Pareto | _pareto_ | _alpha_, _beta_ ∈ ℝ⁺ | ParetoGen |
-| Rayleigh | _rayleigh_ | _a_ ∈ ℝ, _beta_ ∈ ℝ⁺ |RayleighGen |
+| Rayleigh | _rayleigh_ | _beta_ ∈ ℝ⁺ (version 1.0: _a_ ∈ ℝ required, later versions: fixed _a_=0) |RayleighGen |
 | Student | _student_ | _n_ ∈ ℕ⁺ | StudentGen |
 | Weibull | _weibull_ | _alpha_, _lambda_ ∈ ℝ⁺, delta ∈ ℝ | WeibullGen |
