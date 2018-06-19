@@ -24,7 +24,7 @@ The documentation of the used library classes can be found at:
 | Gumbel (only in version 1.0) | _gumbel_ | _beta_ ∈ ℝ\\{0}, delta ∈ ℝ | GumbelGen |
 | Laplace | _laplace_ | _beta_ ∈ ℝ⁺, mu ∈ ℝ | LaplaceGen |
 | Logistic | _logistic_ | _mu_ ∈ ℝ, _s_ ∈ ℝ⁺ (version 1.0: _alpha_ instead of _mu_ and _lambda_ instead of _1/s_) | LogisticGen |
-| Log logistic | _loglogistic_ | _alpha_, _beta_ ∈ ℝ⁺ | LoglogisticGen |
+| Log logistic (only in version 1.0) | _loglogistic_ | _alpha_, _beta_ ∈ ℝ⁺ | LoglogisticGen |
 | Pareto | _pareto_ | _alpha_, _beta_ ∈ ℝ⁺ | ParetoGen |
 | Rayleigh | _rayleigh_ | _a_ ∈ ℝ, _beta_ ∈ ℝ⁺ |RayleighGen |
 | Student | _student_ | _n_ ∈ ℕ⁺ | StudentGen |
